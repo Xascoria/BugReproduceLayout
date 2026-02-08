@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dsppjia73h4ng"]
+
+[node name="Root" type="ColorRect" unique_id=641564148]
+offset_left = 8.0
+offset_top = 512.0
+offset_right = 1128.0
+offset_bottom = 648.0
+color = Color(0.57266915, 1.1792034e-06, 3.3691526e-07, 1)

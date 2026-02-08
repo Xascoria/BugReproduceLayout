@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://grccoqf1dw23"]
+
+[node name="Button2" type="Button" unique_id=1298427039]
+offset_left = 8.0
+offset_top = 184.0
+offset_right = 106.0
+offset_bottom = 216.0
+text = "Button Test"

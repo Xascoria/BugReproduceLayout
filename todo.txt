@@ -1,0 +1,10 @@
+
+actual identity - if the name matches a valid newspaper identity
+close in age ~ 10 years with death identity
+matching image - real image
+accurate id number - calculated identity number accurate
+accurate gender
+high quality work - everything is in the right casing format etc
+
+in computer scene, a bug is triggered where orderpanel, at pixel 8 does not set the offset left to 8 in tscn therefore causing the wrong layout
+engine bug? See if its reproducible in a new project
