@@ -44,7 +44,7 @@ text = "Button Test 1"
 [node name="Button2" parent="Panel" unique_id=1298427039 instance=ExtResource("2_fh3ws")]
 layout_mode = 0
 offset_top = 144.0
-offset_right = 136.0
+offset_right = 144.0
 offset_bottom = 176.0
 text = "Button Test 2"
 
